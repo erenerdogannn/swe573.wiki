@@ -41,3 +41,16 @@
 
 __NOTOC__
 === Software Requirements Specification ===
+
+{| class="wikitable"
+|-
+|<b>Date</b> 
+|<b>Author</b>
+|<b>Verison</b>
+|<b>Comment</b>
+|-
+|22 Feb 2016
+|Eren Erdoğan
+|v1.0
+|Initial Draft
+|}
