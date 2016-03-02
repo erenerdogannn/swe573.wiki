@@ -1,3 +1,5 @@
-Welcome to the swe573 wiki!
+
+1. Software Requirements Specification Document: Includes requirements of SWE 573 project.
+2. Mockups: N/A
 
 **Important:** "SRS" and "Hello World" wikis have 500 error problem.
